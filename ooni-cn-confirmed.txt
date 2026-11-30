@@ -46,6 +46,7 @@ api.dating.viber.com
 api.viber.com
 api2.sr.roku.com
 app.element.io
+app.wire.com
 arabicdawateislami.net
 archiveofourown.org
 art-ghadimiha.blogspot.com
@@ -107,6 +108,7 @@ chinalawandpolicy.com
 chinamediaproject.org
 chinaworker.info
 chrlawyers.hk
+citizenlab.ca
 cliti.com
 cloud.app.box.com
 cn.reuters.com
@@ -119,7 +121,6 @@ core.viber.com
 corp.bounceme.netoppofcassandraddd-k8s-flightapi-apigee-gatewayacsradio.spring.netoppofentrydddddddddd-krdddddddddcorporation.devradionetoppofcassandraddd-k8s-flightapi-apigee.triplinkintl.com
 covid-19truth.info
 cpj.org
-cppc1989.blogspot.com
 cptn-seven.vercel.app
 cutout.pro
 cyprus-mail.com
@@ -234,6 +235,7 @@ ici.radio-canada.ca
 idemocracy.asia
 igp-ig-release-frontend-jp-cv.line-apps.com
 ijmldctj.cc
+imgur.com
 imo.im
 incloak.com
 instagram.uptodown.com
@@ -303,7 +305,6 @@ madamirror9.appspot.com
 madouvideo.cc
 mads.dailymail.co.uk
 mail.proton.me
-mailchi.mp
 manager-line-scdn-net.vcdn.line-apps.com
 mangmang.run
 maps.google.gm
@@ -372,6 +373,7 @@ orientaldaily.on.cc
 origin.bounceme.netoppofcassandraddd-k8s-prd.netoppofentrydddddddddd-krdddddddddcorporation.devradionetoppofcassandraddd-k8s-prddevenv2.triplinkintl.com
 ovojav.cc
 ovojav.org
+ovojav21.cc
 ovojav8.cc
 owedjiw.cn
 pagepoker-line-scdn-net.vcdn.line-apps.com
@@ -623,7 +625,6 @@ www.chinesepen.org
 www.clipconverter.cc
 www.cllzx1.com
 www.clubhouse.com
-www.clubhouseapi.com
 www.coqnu.com
 www.covid19classaction.it
 www.cpba1.com
@@ -632,6 +633,7 @@ www.csis.org
 www.dailysabah.com
 www.dalailamaworld.com
 www.dinotube.com
+www.dw.com
 www.dwnews.com
 www.earthcam.com
 www.easy-hide-ip.com
@@ -645,7 +647,6 @@ www.etaa.org.au
 www.falundafa.org
 www.fcchk.org
 www.filterbypass.me
-www.forbes.com
 www.forhertube.com
 www.freeproxy.asia
 www.frontlinedefenders.org
@@ -675,7 +676,7 @@ www.huaxiabao.org
 www.huffpost.com
 www.humanrightsfirst.org
 www.hurriyetdailynews.com
-www.idelreal.org
+www.ifex.org
 www.ifj.org
 www.ikhwanwiki.com
 www.ilga-europe.org
@@ -690,6 +691,7 @@ www.jihadwatch.org
 www.joinclubhouse.com
 www.kakaocorp.com
 www.kproxy.com
+www.kucoin.com
 www.lds11.com
 www.lesbianpornvideos.com
 www.lightsailvpn.com
@@ -721,10 +723,10 @@ www.paltalk.com
 www.pandashield.com
 www.patreon.com
 www.peacefire.org
+www.pen-international.org
 www.persecution.org
 www.pixiv.net
 www.playboy.com
-www.plurk.com
 www.pochta.ru
 www.pornerbros.com
 www.pornhd.com
@@ -741,6 +743,7 @@ www.proxysite.com
 www.ptt.cc
 www.purevpn.com
 www.quora.com
+www.renyurenquan.org
 www.rfa.org
 www.rferl.org
 www.rfi.fr
@@ -777,6 +780,7 @@ www.undofilters.com
 www.us-proxy.org
 www.ushahidi.com
 www.ushmm.org
+www.utorrent.com
 www.uyghurcongress.org
 www.v2ray.com
 www.vatican.va
@@ -786,11 +790,11 @@ www.voxer.com
 www.vpngate.net
 www.vpnsecure.me
 www.websurf.in
-www.whatsapp.com
 www.wsj.com
 www.xigua321.com
 www.xlxx.com
 www.xvideos.com
+www.y2mate.com
 www.yenisafak.com
 www.yms4.com
 www.zacebookpk.com
