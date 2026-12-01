@@ -353,7 +353,6 @@ ns2157.citex.info
 ns2385.citex.info
 ns3080.citex.info
 nwnit.app.box.com
-nypost.com
 obs-jp.line-apps.com
 obs-jp2-addr-ds.line-apps.com
 obs-sg-addr.line-apps.com
@@ -655,6 +654,7 @@ www.fuq.com
 www.fux.com
 www.gaymaletube.com
 www.globalr2p.org
+www.glsen.org
 www.godfootsteps.org
 www.gonzoxxxmovies.com
 www.gotquestions.org
@@ -670,6 +670,7 @@ www.hkfront.org
 www.hola.org
 www.homeproxy.com
 www.hotspotshield.com
+www.hrc.org
 www.hrichina.org
 www.hrw.org
 www.huaxiabao.org
@@ -689,7 +690,6 @@ www.ivpn.net
 www.ixxx.com
 www.jihadwatch.org
 www.joinclubhouse.com
-www.kakaocorp.com
 www.kproxy.com
 www.kucoin.com
 www.lds11.com
@@ -771,7 +771,6 @@ www.toroporno.com
 www.trust.zone
 www.ttdm7.me
 www.ttdm8.me
-www.tube8.com
 www.tubegalore.com
 www.tubeporn.com
 www.tubepornstars.com
@@ -860,7 +859,6 @@ zbggbktlr.cc
 zello.com
 zend2.com
 zendproxy.com
-zenmate.com
 zfp165.buzz
 zfp173.buzz
 zhs.globalvoices.org
