@@ -47,6 +47,7 @@ api2.sr.roku.com
 app.element.io
 app.wire.com
 arabicdawateislami.net
+archive.is
 archiveofourown.org
 art-ghadimiha.blogspot.com
 asiatimes.com
@@ -318,7 +319,6 @@ media.fevn1-1.fna.whatsapp.net
 media.viber.com
 medium.com
 mega.io
-mega.nz
 melonstube.com
 metaporn.com
 middleeastmonitor.com
@@ -474,7 +474,6 @@ talk-chateffect-line-scdn-net.vcdn.line-apps.com
 talk-suggestions-tos.landpress.line.me
 tchrd.org
 telegram.org
-terminus2049.github.io
 test.bounceme.netoppofentrydddddddddd.netoppofcassandraddd-gateway.content-netoppofentrydddddddddd-krdddddddddcorporation.netoppofentryddddddddddadminsradiodevradioregion.triplinkintl.com
 tgtube.com
 theinitium.com
@@ -515,7 +514,6 @@ tzsp.me
 uat.bounceme.net.netoppofcassandraddd.kibana-krddddddddd.authorizationnetoppofentrydddddddddd-krddddddddd.latin-ali.triplinkintl.com
 uhrp.org
 ukexs.com
-ultrasurf.us
 ultravpn.com
 unblockvideos.com
 undress.app
@@ -574,7 +572,6 @@ webproxy.idsru4ru.push-center-sandbox-dev.us-research-ua.dev-aemep-idsru-hd-mobi
 websiteproxy.net
 wefightcensorship.org
 whrdic.org
-wikimapia.org
 windscribe.com
 wkqwhoe.cn
 wn09.shop
@@ -584,7 +581,6 @@ wtktneny.cc
 wwmpgwtv.cc
 www.128av.app
 www.4everproxy.com
-www.4shared.com
 www.64memo.com
 www.881903.com
 www.9sesp1.com
@@ -608,6 +604,7 @@ www.bbc.co.uk
 www.bbc.com
 www.binance.com
 www.bitchop.net
+www.bitchute.com
 www.brookings.edu
 www.business-humanrights.org
 www.businessinsider.com
@@ -619,7 +616,6 @@ www.cllzx1.com
 www.clubhouse.com
 www.coqnu.com
 www.covid19classaction.it
-www.cpba1.com
 www.cpj.org
 www.csis.org
 www.dailysabah.com
