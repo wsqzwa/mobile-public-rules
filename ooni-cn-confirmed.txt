@@ -1,5 +1,4 @@
 125av.cc
-128av.app
 15av.me
 17.live
 2019.ncov.wtf
@@ -8,6 +7,7 @@
 45930.com
 4bn.ir
 51av21.com
+51av23.com
 51av25.com
 51avh30.com
 51avh39.com
@@ -81,7 +81,6 @@ bouncer.ooni.io
 br.stripchat.com
 brave.com
 briarproject.org
-bridges.torproject.org
 brown.line-apps.com
 bsky.app
 btguard.com
@@ -155,7 +154,6 @@ ellucian.app.box.com
 email.gate.analytics.webproxy.idc.chinamobile.com
 email.roku.com
 en.minghui.org
-etherscan.io
 eu20.proxysite.com
 eu3.proxysite.com
 eu9.proxysite.com
@@ -188,7 +186,6 @@ geph.io
 getfleshy.com
 geti2p.net
 getlantern.org
-getoutline.org
 getsession.org
 gettr.com
 ghettotube.com
@@ -263,6 +260,7 @@ kele47.xyz
 kele51.xyz
 khilafah.net
 krddddddddddata9grafana.bounceme.netoppofcassandraddd-gateway.netoppofentrydddddddddd-krdddddddddcorporation.administratornetoppofentryddddddddddadminsradiodevradioregion.triplinkintl.com
+laborrights.org
 lalgbtcenter.org
 language.viber.com
 lantern.io
@@ -344,6 +342,7 @@ nex1music.ir
 nghiencuuquocte.org
 nmhg.app.box.com
 nordvpn.com
+nostr.com
 novatheme.coindcx.com
 ns2157.citex.info
 ns2385.citex.info
@@ -360,7 +359,6 @@ oldertube.com
 olovetime.com
 onlyfans.com
 openai-identity.viber.com
-opensea.io
 opmoxci.cn
 oportunidadong.blogspot.com
 orichi247.workers.dev
@@ -401,7 +399,6 @@ proxy.red
 proxyarab.com
 proxyload.net
 proxynetwork.org.uk
-proxynova.com
 proxyservers.pro
 qc.4everproxy.com
 qdgpyz.com
@@ -618,7 +615,6 @@ www.coqnu.com
 www.covid19classaction.it
 www.cpj.org
 www.csis.org
-www.dailysabah.com
 www.dalailamaworld.com
 www.dinotube.com
 www.dw.com
@@ -692,7 +688,6 @@ www.maturetube.com
 www.melonstube.com
 www.meme.chat
 www.mideastyouth.com
-www.mingpao.com
 www.mmzx4.com
 www.mvll2.com
 www.nbcnews.com
@@ -741,7 +736,6 @@ www.saaid.net
 www.sbc.net
 www.scmp.com
 www.search.com
-www.secretchina.com
 www.sendspace.com
 www.sis001.com
 www.smhric.org
