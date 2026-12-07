@@ -346,6 +346,7 @@ ns2157.citex.info
 ns2385.citex.info
 ns3080.citex.info
 nwnit.app.box.com
+nypost.com
 obs-jp.line-apps.com
 obs-jp2-addr-ds.line-apps.com
 obs-sg-addr.line-apps.com
@@ -472,7 +473,6 @@ telegram.org
 test.bounceme.netoppofentrydddddddddd.netoppofcassandraddd-gateway.content-netoppofentrydddddddddd-krdddddddddcorporation.netoppofentryddddddddddadminsradiodevradioregion.triplinkintl.com
 tgtube.com
 theinitium.com
-theins.press
 theintercept.com
 thepiratebay.org
 thespiritoftengri.com
@@ -586,7 +586,6 @@ www.aljazeera.com
 www.aljazeera.net
 www.alukah.net
 www.americannaziparty.com
-www.amnesty.org
 www.amnesty.org.hk
 www.amnestyusa.org
 www.apetube.com
@@ -648,7 +647,6 @@ www.hidemebro.com
 www.hidemyass.com
 www.hizb-ut-tahrir.org
 www.hkbookcity.com
-www.hkfront.org
 www.hola.org
 www.homeproxy.com
 www.hotspotshield.com
@@ -664,7 +662,6 @@ www.ifj.org
 www.ikhwanwiki.com
 www.ilga-europe.org
 www.indiatimes.com
-www.inmediahk.net
 www.instagram.com
 www.ishr.ch
 www.iuhrdf.org
@@ -689,7 +686,6 @@ www.mideastyouth.com
 www.mmzx4.com
 www.mvll2.com
 www.nbcnews.com
-www.ned.org
 www.newipnow.com
 www.occrp.org
 www.oldertube.com
@@ -840,4 +836,3 @@ zendproxy.com
 zfp165.buzz
 zfp173.buzz
 zhs.globalvoices.org
-zylogistics.net
