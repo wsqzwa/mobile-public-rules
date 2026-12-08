@@ -162,7 +162,6 @@ exhentai.org
 explorer.ooni.org
 external-content.duckduckgo.com
 f-droid.org
-farsi.euronews.com
 ffqla.net
 findtubes.com
 firewall-wp.bounceme.netoppofcassandraddd-k8s-prd.netoppofentrydddddddddd-krdddddddddcorporation.boards.devradionetoppofcassandraddd-k8s-prd.triplinkintl.com
@@ -192,6 +191,7 @@ gist.github.com
 git.io
 git.wondershare.cn
 gitlab.com
+globalbpa.net
 globalvoices.org
 glswww.cn
 goallway.com
@@ -253,6 +253,7 @@ kele35.xyz
 kele36.xyz
 kele40.xyz
 kele41.xyz
+kele42.xyz
 kele43.xyz
 kele45.xyz
 kele47.xyz
@@ -345,6 +346,7 @@ novatheme.coindcx.com
 ns2157.citex.info
 ns2385.citex.info
 ns3080.citex.info
+ntdtv.com8.7.198.45www.peacehall.com59.24.3.173www.wujie.net
 nwnit.app.box.com
 nypost.com
 obs-jp.line-apps.com
@@ -461,6 +463,7 @@ staticxx.facebook.com
 steamcommunity.com
 stickers.viber.com
 stocking-tease.com
+stopcensoring.me
 studentsforafreetibet.org
 substack.com
 sumangaonline.com
@@ -586,7 +589,6 @@ www.aljazeera.com
 www.aljazeera.net
 www.alukah.net
 www.americannaziparty.com
-www.amnesty.org.hk
 www.amnestyusa.org
 www.apetube.com
 www.article19.org
@@ -627,6 +629,7 @@ www.englandproxy.co.uk
 www.etaa.org.au
 www.falundafa.org
 www.fcchk.org
+www.fidh.org
 www.filterbypass.me
 www.forhertube.com
 www.freeproxy.asia
@@ -684,6 +687,7 @@ www.melonstube.com
 www.meme.chat
 www.mideastyouth.com
 www.mmzx4.com
+www.mmzx6.com
 www.mvll2.com
 www.nbcnews.com
 www.newipnow.com
@@ -775,7 +779,6 @@ www.zacebookpk.com
 www.zalmos.com
 www.zeronet.io
 www.zophar.net
-www.zzjn3.com
 www39.tubidy.buzz
 xdlab.ru
 xigua321.com
