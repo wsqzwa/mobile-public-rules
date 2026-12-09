@@ -48,6 +48,7 @@ app.element.io
 app.wire.com
 arabicdawateislami.net
 archive.is
+archive.ph
 archiveofourown.org
 art-ghadimiha.blogspot.com
 asiatimes.com
@@ -58,7 +59,6 @@ auopavrd.cc
 authenticator-api.proton.me
 az.app.box.com
 azbyka.ru
-azuldelzulia.blogspot.com
 b6b.ir
 bacaytruc.blogspot.com
 backchina.com
@@ -94,7 +94,6 @@ cdn.hinet.net
 cdns.grindr.com
 cdporg.blogspot.com
 cgxdave.coindcx.com
-chat.openai.com
 chatgpt.com
 chats.viber.com
 checkip.windscribe.com
@@ -160,14 +159,12 @@ eurasianet.org
 exchangeaccounting20b.webproxy.idc-lorien21swww.bltheluxurystorontor.mgmt.toronto.ups.com.cn
 exhentai.org
 explorer.ooni.org
-external-content.duckduckgo.com
 f-droid.org
 ffqla.net
 findtubes.com
 firewall-wp.bounceme.netoppofcassandraddd-k8s-prd.netoppofentrydddddddddd-krdddddddddcorporation.boards.devradionetoppofcassandraddd-k8s-prd.triplinkintl.com
 flink.webproxy.idc-lorien.proxy.5.area510zyxwvuts4rqponmlk.glategoryfronicsadnswildcardproducts.wiremobile33733-apps-19updated-east-6-rpcjune.h.canva-apps.cn
 fluro.subsplash.com
-foreignpolicy.com
 foximx.com
 freedomhouse.org
 freesafeip.com
@@ -293,7 +290,6 @@ lupm.org
 lupoporno.com
 m88123.com
 mada22.appspot.com
-madamirror11.appspot.com
 madamirror18.appspot.com
 madamirror9.appspot.com
 madouvideo.cc
@@ -316,6 +312,7 @@ media.fevn1-1.fna.whatsapp.net
 media.viber.com
 medium.com
 mega.io
+mega.nz
 melonstube.com
 metaporn.com
 middleeastmonitor.com
@@ -570,6 +567,7 @@ webproxy.idsru4ru.push-center-sandbox-dev.us-research-ua.dev-aemep-idsru-hd-mobi
 websiteproxy.net
 wefightcensorship.org
 whrdic.org
+wikileaks.org
 windscribe.com
 wkqwhoe.cn
 wn09.shop
@@ -582,7 +580,6 @@ www.4everproxy.com
 www.64memo.com
 www.881903.com
 www.9sesp1.com
-www.abc.net.au
 www.adultpfree.com
 www.advocate.com
 www.aljazeera.com
@@ -642,7 +639,6 @@ www.globalr2p.org
 www.glsen.org
 www.godfootsteps.org
 www.gonzoxxxmovies.com
-www.gotquestions.org
 www.grindr.com
 www.gyalwarinpoche.com
 www.hguaw.com
@@ -702,7 +698,6 @@ www.overdrive.com
 www.oxfordscholarship.com
 www.paltalk.com
 www.pandashield.com
-www.patreon.com
 www.peacefire.org
 www.pen-international.org
 www.persecution.org
@@ -733,6 +728,7 @@ www.rti.org.tw
 www.saaid.net
 www.sbc.net
 www.scmp.com
+www.scribd.com
 www.search.com
 www.sendspace.com
 www.sis001.com
