@@ -9,6 +9,7 @@
 51av21.com
 51av23.com
 51av25.com
+51av29.com
 51avh30.com
 51avh39.com
 7819777.com
@@ -67,7 +68,6 @@ bannedbook.org
 baosumuju.com
 basemaps.arcgis.com
 beta.webproxy.idc-lorienk48kjihgfedcba988258.bh-arppofind.comssets.areariserv600038media.glategoryfronicsadnswildcardproducts.europewestwire.w.canva-apps.cn
-bfiebon.com
 bgz123.cn
 bigsoso.com
 bigthink.com
@@ -214,6 +214,7 @@ hmjd8.com
 hola.org
 home.115.com
 hongkongdollvideo.org
+hornybanana.com
 hoxx.com
 humanrightshouse.org
 i.instagram.com
@@ -231,7 +232,6 @@ incloak.com
 instagram.uptodown.com
 internal.webproxy.idc-lorien3.azuredevs-65tpp8l-bh-secure-cse-video-private-a-dnssubsets.comssets03.glategoryfronicsadnswildcardproducts.03vpncloud-gitwiresandbox.2.canva-apps.cn
 ipfs.io
-ir.voanews.com
 islamhouse.com
 islamonline.net
 ispunblock.com
@@ -289,6 +289,7 @@ lupm.org
 lupoporno.com
 m88123.com
 mada22.appspot.com
+madamasrmirror.appspot.com
 madamirror18.appspot.com
 madamirror9.appspot.com
 madouvideo.cc
@@ -721,7 +722,6 @@ www.quora.com
 www.renyurenquan.org
 www.rfa.org
 www.rferl.org
-www.rfi.fr
 www.rthk.hk
 www.rti.org.tw
 www.saaid.net
@@ -730,7 +730,6 @@ www.scmp.com
 www.scribd.com
 www.search.com
 www.sendspace.com
-www.sis001.com
 www.smhric.org
 www.snapchat.com
 www.socks-proxy.net
