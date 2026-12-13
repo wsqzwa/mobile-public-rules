@@ -1723,6 +1723,7 @@ AND,((NETWORK,TCP),(DST-PORT,80),(OR,((DOMAIN-REGEX,^$),(DOMAIN-REGEX,^[0-9a-fA-
 AND,((NETWORK,TCP),(DST-PORT,80),(OR,((DOMAIN-REGEX,^$),(DOMAIN-REGEX,^[0-9a-fA-F:.]+$))),(IP-CIDR,45.154.13.182/32,no-resolve))
 AND,((NETWORK,TCP),(DST-PORT,80),(OR,((DOMAIN-REGEX,^$),(DOMAIN-REGEX,^[0-9a-fA-F:.]+$))),(IP-CIDR,45.154.13.81/32,no-resolve))
 AND,((NETWORK,TCP),(DST-PORT,80),(OR,((DOMAIN-REGEX,^$),(DOMAIN-REGEX,^[0-9a-fA-F:.]+$))),(IP-CIDR,45.249.247.200/32,no-resolve))
+AND,((NETWORK,TCP),(DST-PORT,80),(OR,((DOMAIN-REGEX,^$),(DOMAIN-REGEX,^[0-9a-fA-F:.]+$))),(IP-CIDR,45.89.235.22/32,no-resolve))
 AND,((NETWORK,TCP),(DST-PORT,80),(OR,((DOMAIN-REGEX,^$),(DOMAIN-REGEX,^[0-9a-fA-F:.]+$))),(IP-CIDR,46.174.158.130/32,no-resolve))
 AND,((NETWORK,TCP),(DST-PORT,80),(OR,((DOMAIN-REGEX,^$),(DOMAIN-REGEX,^[0-9a-fA-F:.]+$))),(IP-CIDR,46.82.174.69/32,no-resolve))
 AND,((NETWORK,TCP),(DST-PORT,80),(OR,((DOMAIN-REGEX,^$),(DOMAIN-REGEX,^[0-9a-fA-F:.]+$))),(IP-CIDR,47.90.1.1/32,no-resolve))
@@ -2553,7 +2554,6 @@ AND,((NETWORK,TCP),(DST-PORT,80),(OR,((DOMAIN-REGEX,^$),(DOMAIN-REGEX,^[0-9a-fA-
 AND,((NETWORK,TCP),(DST-PORT,80),(OR,((DOMAIN-REGEX,^$),(DOMAIN-REGEX,^[0-9a-fA-F:.]+$))),(IP-CIDR,74.125.129.91/32,no-resolve))
 AND,((NETWORK,TCP),(DST-PORT,80),(OR,((DOMAIN-REGEX,^$),(DOMAIN-REGEX,^[0-9a-fA-F:.]+$))),(IP-CIDR,74.125.129.93/32,no-resolve))
 AND,((NETWORK,TCP),(DST-PORT,80),(OR,((DOMAIN-REGEX,^$),(DOMAIN-REGEX,^[0-9a-fA-F:.]+$))),(IP-CIDR,74.125.129.97/32,no-resolve))
-AND,((NETWORK,TCP),(DST-PORT,80),(OR,((DOMAIN-REGEX,^$),(DOMAIN-REGEX,^[0-9a-fA-F:.]+$))),(IP-CIDR,74.125.13.140/32,no-resolve))
 AND,((NETWORK,TCP),(DST-PORT,80),(OR,((DOMAIN-REGEX,^$),(DOMAIN-REGEX,^[0-9a-fA-F:.]+$))),(IP-CIDR,74.125.130.100/32,no-resolve))
 AND,((NETWORK,TCP),(DST-PORT,80),(OR,((DOMAIN-REGEX,^$),(DOMAIN-REGEX,^[0-9a-fA-F:.]+$))),(IP-CIDR,74.125.130.101/32,no-resolve))
 AND,((NETWORK,TCP),(DST-PORT,80),(OR,((DOMAIN-REGEX,^$),(DOMAIN-REGEX,^[0-9a-fA-F:.]+$))),(IP-CIDR,74.125.130.103/32,no-resolve))
@@ -4748,6 +4748,7 @@ DOMAIN,368668.cc
 DOMAIN,3688js.com
 DOMAIN,36ccc.net
 DOMAIN,36ddd.net
+DOMAIN,36dm.com
 DOMAIN,36eee.net
 DOMAIN,36kkk.net
 DOMAIN,36ooo.net
@@ -5235,7 +5236,6 @@ DOMAIN,556.info.tm
 DOMAIN,556.slyip.com
 DOMAIN,55667.com
 DOMAIN,5567.slyip.net
-DOMAIN,556js.com
 DOMAIN,557.etowns.org
 DOMAIN,557.slyip.net
 DOMAIN,558.slyip.net
@@ -5590,7 +5590,6 @@ DOMAIN,6mj1.iqi.asu.su
 DOMAIN,6mmh.com
 DOMAIN,6mn1.onmypc.biz
 DOMAIN,6mn2.changeip.net
-DOMAIN,6o6e.5.shop.tm
 DOMAIN,6park.com
 DOMAIN,6park.news
 DOMAIN,6parkbbs.com
@@ -5907,6 +5906,7 @@ DOMAIN,86.mee.3d-game.com
 DOMAIN,8601234.com
 DOMAIN,861tyf.com
 DOMAIN,863.etowns.org
+DOMAIN,863171.com
 DOMAIN,864.com
 DOMAIN,866677.xyz
 DOMAIN,866zw.org
@@ -6190,7 +6190,6 @@ DOMAIN,98440.com
 DOMAIN,985.so
 DOMAIN,985588.com
 DOMAIN,985fm.ca
-DOMAIN,98833a.com
 DOMAIN,98898.vip
 DOMAIN,98955l.com
 DOMAIN,989i989i.com
@@ -6252,7 +6251,6 @@ DOMAIN,99flc.com
 DOMAIN,99hq.4.shop.tm
 DOMAIN,99itv.net
 DOMAIN,99k.dns-dns.com
-DOMAIN,99ranch.com
 DOMAIN,99re.cc
 DOMAIN,99re.com
 DOMAIN,99thdistrictteaparty.blogspot.jp
@@ -6579,7 +6577,6 @@ DOMAIN,ac.as.gaw.flnet.org
 DOMAIN,ac.gaw.flnet.org
 DOMAIN,ac01.bestdns.info
 DOMAIN,academic-p2p.appspot.com
-DOMAIN,academic.microsoft.com
 DOMAIN,academic.oup.com
 DOMAIN,academickids.com
 DOMAIN,academictorrents.com
@@ -6801,6 +6798,7 @@ DOMAIN,administracionespublicas.gob.es
 DOMAIN,administration-etrangers-en-france.interieur.gouv.fr
 DOMAIN,admiralmarkets.sc
 DOMAIN,admission.ic.edu
+DOMAIN,admissionguard.com
 DOMAIN,admissions.nic.in
 DOMAIN,admissions.stanford.edu
 DOMAIN,admissionsessayhelp.com
@@ -7060,8 +7058,10 @@ DOMAIN,aidol.asia
 DOMAIN,aidsfonds.org
 DOMAIN,aidsfreeworld.org
 DOMAIN,aiducation.org
-DOMAIN,aidungeon.com
 DOMAIN,aierport.com
+DOMAIN,aifordum.github.io
+DOMAIN,aify.pages.dev
+DOMAIN,aigirlfriendnetwork.com
 DOMAIN,aigocode.app
 DOMAIN,aigptx.top
 DOMAIN,aigreen.com.tw
@@ -8144,6 +8144,7 @@ DOMAIN,app.gd.ddns.name
 DOMAIN,app.gumroad.com
 DOMAIN,app.heygen.com
 DOMAIN,app.hicam.net
+DOMAIN,app.huakacomic.com
 DOMAIN,app.hyperliquid.xyz
 DOMAIN,app.imdb.com
 DOMAIN,app.jesusfilmmedia.org
@@ -8886,6 +8887,7 @@ DOMAIN,avatarify.ai
 DOMAIN,avatars.githubusercontent.com
 DOMAIN,avatars4.githubusercontent.com
 DOMAIN,avatarsdk.com
+DOMAIN,avatarthezigginianempire.fandom.com
 DOMAIN,avatrade-world.asia
 DOMAIN,avatrade.com
 DOMAIN,avatrade.com.tw
@@ -9978,6 +9980,7 @@ DOMAIN,bi-si11.xyz
 DOMAIN,bi-si2.xyz
 DOMAIN,bi-si888.xyz
 DOMAIN,bi-si999.xyz
+DOMAIN,bi119ate5hxk.net
 DOMAIN,biantube.com
 DOMAIN,bianyisou.com
 DOMAIN,biaskiller.tumblr.com
@@ -10162,6 +10165,7 @@ DOMAIN,biquzw.la
 DOMAIN,bird.habedieeh.re
 DOMAIN,bird.trom.tf
 DOMAIN,birdblog.pixnet.net
+DOMAIN,birdbox.fun
 DOMAIN,birnbaum.myftp.org
 DOMAIN,birthday-site-pi-opal.vercel.app
 DOMAIN,birukbiruk80.wixsite.com
@@ -11948,7 +11952,6 @@ DOMAIN,cattide.com
 DOMAIN,cattt.com
 DOMAIN,catvod-live-support.vercel.app
 DOMAIN,catvpn.com
-DOMAIN,caulacbonhabaotudo.wordpress.com
 DOMAIN,caus.com
 DOMAIN,cavecn.com
 DOMAIN,cavporn.com
@@ -12326,6 +12329,7 @@ DOMAIN,changedesign99.wixsite.com
 DOMAIN,changehero.io
 DOMAIN,changeip.name
 DOMAIN,changeip.net
+DOMAIN,changeiponline.com
 DOMAIN,changelly.com
 DOMAIN,changenow.io
 DOMAIN,changp.com
@@ -12382,6 +12386,7 @@ DOMAIN,chat.aigc369.com
 DOMAIN,chat.amazon.co.jp
 DOMAIN,chat.burn.hair
 DOMAIN,chat.cc
+DOMAIN,chat.chatra.io
 DOMAIN,chat.com
 DOMAIN,chat.deviantart.com
 DOMAIN,chat.f1.com.tw
@@ -13163,7 +13168,6 @@ DOMAIN,clubhousedb.com
 DOMAIN,clubofmozambique.com
 DOMAIN,cluboptions.com
 DOMAIN,clubpenguin.wikia.com
-DOMAIN,clubpenguinuploads.wordpress.com
 DOMAIN,clubseventeen.com
 DOMAIN,clubthaichix.com
 DOMAIN,clubtug.com
@@ -13630,7 +13634,6 @@ DOMAIN,consumer.org.hk
 DOMAIN,consumerreports.com
 DOMAIN,contactcars.com
 DOMAIN,contactmagazine.net
-DOMAIN,contactme.cl
 DOMAIN,contactoffice.com
 DOMAIN,contactosecreto.com
 DOMAIN,contacts.google.com
@@ -14079,7 +14082,6 @@ DOMAIN,cum4k.com
 DOMAIN,cum4k.tube
 DOMAIN,cumblastcity.com
 DOMAIN,cumeatingcuckolds.com
-DOMAIN,cumfiesta.com
 DOMAIN,cumilf.com
 DOMAIN,cumlouder.com
 DOMAIN,cumporntrends.com
@@ -14561,6 +14563,7 @@ DOMAIN,data.abebooks.com
 DOMAIN,data.cnbc.com
 DOMAIN,data.consilium.europa.eu
 DOMAIN,data.itatao.com
+DOMAIN,data.oecd.org
 DOMAIN,data.scmp.com
 DOMAIN,data.srf.ch
 DOMAIN,data.tea.mywire.org
@@ -14765,6 +14768,7 @@ DOMAIN,deboyace.com
 DOMAIN,debt4k.com
 DOMAIN,dec1.vhzkdocs2.workers.dev
 DOMAIN,dec12.com
+DOMAIN,dec13.com
 DOMAIN,dec9.com
 DOMAIN,deca.art
 DOMAIN,decanter.com
@@ -14772,6 +14776,7 @@ DOMAIN,decaturdaily.com
 DOMAIN,deccanchronicle.com
 DOMAIN,deccanherald.com
 DOMAIN,december12.com
+DOMAIN,december13.com
 DOMAIN,decembrie89.tvr.ro
 DOMAIN,decenter.org
 DOMAIN,decentraland.org
@@ -14990,7 +14995,6 @@ DOMAIN,develop.timbrado.com.mx
 DOMAIN,developer.android.com
 DOMAIN,developer.apple.com
 DOMAIN,developer.chrome.com
-DOMAIN,developer.google.com
 DOMAIN,developer.here.com
 DOMAIN,developer.kkbox.com
 DOMAIN,developer.twitter.com
@@ -15332,6 +15336,7 @@ DOMAIN,dmky.org
 DOMAIN,dmmbus.bar
 DOMAIN,dmmbus.com
 DOMAIN,dmmbus.fun
+DOMAIN,dmn12.vip
 DOMAIN,dmnyy.j5.biz.tm
 DOMAIN,dmshuzhai.com
 DOMAIN,dn-l0-story.kakao.co.kr
@@ -15635,6 +15640,7 @@ DOMAIN,donou.ro
 DOMAIN,dontblockme.org
 DOMAIN,dontbubble.us
 DOMAIN,dontfilter.us
+DOMAIN,dontstarve.fandom.com
 DOMAIN,donttrack.us
 DOMAIN,doo.idv.tw
 DOMAIN,dooh.cloudflare-dns.com
@@ -16683,6 +16689,7 @@ DOMAIN,eng.majalla.com
 DOMAIN,engineering.carsguide.com.au
 DOMAIN,engineering.instagram.com
 DOMAIN,englandproxy.co.uk
+DOMAIN,english-learning-liart-nine.vercel.app
 DOMAIN,english.aljazeera.net
 DOMAIN,english.astroawani.com
 DOMAIN,english.caixin.com
@@ -18353,6 +18360,7 @@ DOMAIN,forum.hkej.com
 DOMAIN,forum.hkgolden.com
 DOMAIN,forum.iask.ca
 DOMAIN,forum.jeasy.info
+DOMAIN,forum.jogos.uol.com.br
 DOMAIN,forum.kaiyuan.de
 DOMAIN,forum.mobilism.org
 DOMAIN,forum.naixi.net
@@ -20375,6 +20383,7 @@ DOMAIN,google.off.ai
 DOMAIN,google.org
 DOMAIN,google.pk
 DOMAIN,google.pl
+DOMAIN,google.play
 DOMAIN,google.pn
 DOMAIN,google.ps
 DOMAIN,google.pt
@@ -20916,6 +20925,7 @@ DOMAIN,h5.chatnook.com
 DOMAIN,h5.jxysg.net
 DOMAIN,h5.ld20.tv
 DOMAIN,h5.ld62.tv
+DOMAIN,h5.ldsports21.pro
 DOMAIN,h5.shop.tm
 DOMAIN,h5.vs5085.com
 DOMAIN,h52040.com
@@ -22038,7 +22048,6 @@ DOMAIN,homenet.org
 DOMAIN,homepornbay.com
 DOMAIN,homepornking.com
 DOMAIN,homeproxy.net
-DOMAIN,homes.cs.washington.edu
 DOMAIN,homesteadsurvival.blogspot.hk
 DOMAIN,homestuck.bandcamp.com
 DOMAIN,hometeenmovs.com
@@ -22237,6 +22246,7 @@ DOMAIN,houxu.app
 DOMAIN,hovpn.com
 DOMAIN,how.3d-game.com
 DOMAIN,how.com.vn
+DOMAIN,howareyou.work
 DOMAIN,howdidwedo.herokuapp.com
 DOMAIN,howdoiputthisgently.tumblr.com
 DOMAIN,howenglish.simplybook.asia
@@ -22644,7 +22654,6 @@ DOMAIN,ibchen.com
 DOMAIN,ibcrm.yhjr368.net
 DOMAIN,ibeauty13.pixnet.net
 DOMAIN,ibiling.cn
-DOMAIN,ibkr.com
 DOMAIN,ibkr.com.hk
 DOMAIN,ibksturm.synology.me
 DOMAIN,ibm.app.box.com
@@ -22673,7 +22682,6 @@ DOMAIN,icb.vercel.app
 DOMAIN,icc-cricket.com
 DOMAIN,icc.instructure.com
 DOMAIN,iccnsite.com
-DOMAIN,icdrama.se
 DOMAIN,ice-gay.com
 DOMAIN,ice.frostsky.com
 DOMAIN,ice.io
@@ -22771,6 +22779,7 @@ DOMAIN,identity.buhlergroup.com
 DOMAIN,identity.commercetools.com
 DOMAIN,ideogram.ai
 DOMAIN,idex.io
+DOMAIN,idgroup.ro
 DOMAIN,idic.ro
 DOMAIN,idigest.app
 DOMAIN,idiomconnection.com
@@ -22968,6 +22977,7 @@ DOMAIN,im88.tw
 DOMAIN,image.airav.cc
 DOMAIN,image.cache.storm.mg
 DOMAIN,image.duanzh.com
+DOMAIN,image.itmedia.co.jp
 DOMAIN,image.news.livedoor.com
 DOMAIN,image.playno1.com
 DOMAIN,image.shutterstock.com
@@ -23287,7 +23297,6 @@ DOMAIN,info.matters.news
 DOMAIN,info.tm
 DOMAIN,info140419.over-blog.com
 DOMAIN,info19687.wixsite.com
-DOMAIN,infoalert.ro
 DOMAIN,infobox.ru
 DOMAIN,infocommsociety.com
 DOMAIN,infoduri.com
@@ -24120,7 +24129,6 @@ DOMAIN,jasoncoyne.com
 DOMAIN,jastip-by-letizcia.vercel.app
 DOMAIN,jatikom.com
 DOMAIN,jav-angel.net
-DOMAIN,jav-free.org
 DOMAIN,jav-onlines.com
 DOMAIN,jav-pics.com
 DOMAIN,jav-tube.net
@@ -24432,6 +24440,7 @@ DOMAIN,jf2200.com
 DOMAIN,jf2202.com
 DOMAIN,jf2206.com
 DOMAIN,jf2216.com
+DOMAIN,jf3303.com
 DOMAIN,jf8866.com
 DOMAIN,jf8877.com
 DOMAIN,jfbooks.org
@@ -24638,7 +24647,6 @@ DOMAIN,jmcomic-field.club
 DOMAIN,jmcomic-field.net
 DOMAIN,jmcomic-gura.org
 DOMAIN,jmcomic-hammer.club
-DOMAIN,jmcomic-hok.club
 DOMAIN,jmcomic-idv.org
 DOMAIN,jmcomic-meme.net
 DOMAIN,jmcomic-muscle.org
@@ -25681,7 +25689,6 @@ DOMAIN,kr.search.yahoo.com
 DOMAIN,kr.tradingview.com
 DOMAIN,kr.tuidang.org
 DOMAIN,kr.vpnunlimitedapp.com
-DOMAIN,kr1.imvery.moe
 DOMAIN,kr1.vpnjantit.com
 DOMAIN,kr18plus.com
 DOMAIN,kr2.vpnjantit.com
@@ -26257,6 +26264,7 @@ DOMAIN,league-funny.com
 DOMAIN,leagueofdevotees.blogspot.com
 DOMAIN,leak.xxx
 DOMAIN,leakeddiaries.com
+DOMAIN,leakgallery.com
 DOMAIN,leakslove.com
 DOMAIN,leaksource.info
 DOMAIN,leannecrow.com
@@ -26267,7 +26275,6 @@ DOMAIN,learn-ap-southeast-2-prod-fleet01-xythos.s3.ap-southeast-2.amazonaws.com
 DOMAIN,learn-ap-southeast-2-test-fleet01-xythos.s3.ap-southeast-2.amazonaws.com
 DOMAIN,learn-arduino-red.vercel.app
 DOMAIN,learn.eltngl.com
-DOMAIN,learn.uber.com
 DOMAIN,learnanylanguage.wikia.com
 DOMAIN,learnchinesesongs.blogspot.com
 DOMAIN,learnchinesesongs.blogspot.it
@@ -26457,7 +26464,6 @@ DOMAIN,leu2.itemdb.com
 DOMAIN,level-plus.net
 DOMAIN,levelsex.com
 DOMAIN,leverj.io
-DOMAIN,levitate-qian.github.io
 DOMAIN,levpn.com
 DOMAIN,lewdvrgames.com
 DOMAIN,lewdweb.net
@@ -26507,6 +26513,7 @@ DOMAIN,lhm.org
 DOMAIN,li.mrslove.com
 DOMAIN,lian5.ninth.biz
 DOMAIN,liandong.yibada.com
+DOMAIN,liang2013xiao.wix.com
 DOMAIN,liangent-utils.appspot.com
 DOMAIN,liangyou.net
 DOMAIN,liangyou.nissigz.com
@@ -27294,7 +27301,6 @@ DOMAIN,lyzixuepingtai.net
 DOMAIN,lz.de
 DOMAIN,lzhwp.org
 DOMAIN,lzjthink.blogspot.com
-DOMAIN,lzvpn.com
 DOMAIN,m-and-j-collection.blogspot.pt
 DOMAIN,m-antenna.com
 DOMAIN,m-apps.qoo-app.com
@@ -28151,6 +28157,7 @@ DOMAIN,matteopantano.blogspot.com
 DOMAIN,matters.news
 DOMAIN,matters.town
 DOMAIN,matthewko28.tumblr.com
+DOMAIN,matthieulc.com
 DOMAIN,matthuntersblog.blogspot.com
 DOMAIN,matthuntersblog.blogspot.in
 DOMAIN,mattstewart.name
@@ -29241,7 +29248,6 @@ DOMAIN,mosbatesabz.com
 DOMAIN,moscow.mfa.ee
 DOMAIN,moscow42.global.ssl.fastly.net
 DOMAIN,moshoi.ro
-DOMAIN,moskva.fm
 DOMAIN,mostaql.com
 DOMAIN,mostercockland.com
 DOMAIN,mostpopularpornsites.com
@@ -30992,6 +30998,7 @@ DOMAIN,norvilleparkpool.com
 DOMAIN,norwayvpn.com
 DOMAIN,nos.lol
 DOMAIN,nos.nl
+DOMAIN,noselfsociety.org
 DOMAIN,nostalgia.wikipedia.org
 DOMAIN,nostalgica.cl
 DOMAIN,nostr-relay.app
@@ -31391,7 +31398,6 @@ DOMAIN,oauth.musixmatch.com
 DOMAIN,oauth.telegram.org
 DOMAIN,oauth.tg.dev
 DOMAIN,oauth.theguardian.com
-DOMAIN,oauth.vk.com
 DOMAIN,oauth2.googleapis.com
 DOMAIN,ob1z.4.shop.tm
 DOMAIN,ob7m.66.flnet.org
@@ -32584,6 +32590,7 @@ DOMAIN,penthouse.com
 DOMAIN,penthousegold.com
 DOMAIN,penthousehdtv.com
 DOMAIN,pentland-brands.app.box.com
+DOMAIN,people-press.org
 DOMAIN,people.howstuffworks.com
 DOMAIN,people.ok.ubc.ca
 DOMAIN,people.torproject.org
@@ -34414,7 +34421,6 @@ DOMAIN,punkdb.com
 DOMAIN,punked.us
 DOMAIN,punkgod609.tumblr.com
 DOMAIN,punyu.com
-DOMAIN,purdueglobal.edu
 DOMAIN,pure-payment.com
 DOMAIN,puredrifter.com
 DOMAIN,pureinsight.org
@@ -36004,6 +36010,7 @@ DOMAIN,ru1lib.org
 DOMAIN,ru2.vpnjantit.com
 DOMAIN,ru5.onmypc.biz
 DOMAIN,ru96g.5.shop.tm
+DOMAIN,ruab-sniper.vercel.app
 DOMAIN,ruai.lesile.net
 DOMAIN,rub.mymom.info
 DOMAIN,rubberduck.net
@@ -36469,6 +36476,7 @@ DOMAIN,sb.google.com
 DOMAIN,sb.wixsite.com
 DOMAIN,sbakl.blogspot.com
 DOMAIN,sbc.net
+DOMAIN,sbf-bootstrap5.alwaysdata.net
 DOMAIN,sbf112.com
 DOMAIN,sbf123.com
 DOMAIN,sbf656.com
@@ -36608,6 +36616,7 @@ DOMAIN,scp-wiki-cn.wikidot.com
 DOMAIN,scratch.mit.edu
 DOMAIN,scratch.org
 DOMAIN,scream.netcrew.sbs
+DOMAIN,screamer.wiki
 DOMAIN,screencrush.com
 DOMAIN,screendaily.com
 DOMAIN,screenslate.com
@@ -36706,7 +36715,6 @@ DOMAIN,search.rhscz.eu
 DOMAIN,search.rowie.at
 DOMAIN,search.ruten.com.tw
 DOMAIN,search.sapti.me
-DOMAIN,search.sethforprivacy.com
 DOMAIN,search.smnz.de
 DOMAIN,search.torrends.to
 DOMAIN,search.twitter.com
@@ -36737,7 +36745,6 @@ DOMAIN,searx.perennialte.ch
 DOMAIN,searx.prvcy.eu
 DOMAIN,searx.rhscz.eu
 DOMAIN,searx.ro
-DOMAIN,searx.sethforprivacy.com
 DOMAIN,searx.space
 DOMAIN,searx.tiekoetter.com
 DOMAIN,searx.work
@@ -37424,6 +37431,7 @@ DOMAIN,shenzhoufilm.com
 DOMAIN,shepherd.com
 DOMAIN,sheppnews.com.au
 DOMAIN,sherig.org
+DOMAIN,sherlock-holmes-alpha.vercel.app
 DOMAIN,sherlockholmes.fandom.com
 DOMAIN,shes.lflinkup.net
 DOMAIN,sheseducedme.com
@@ -37569,6 +37577,7 @@ DOMAIN,shun5.ocry.com
 DOMAIN,shunhuang.pixnet.net
 DOMAIN,shuoguai.com
 DOMAIN,shuoqiudi.com
+DOMAIN,shuozhende.com
 DOMAIN,shure.app.box.com
 DOMAIN,shurenschool.joinbbs.net
 DOMAIN,shuspace.shu.ac.uk
@@ -39277,6 +39286,7 @@ DOMAIN,svn.torproject.org
 DOMAIN,svnews.ro
 DOMAIN,svpn.com
 DOMAIN,svs-games.com
+DOMAIN,svs.gsfc.nasa.gov
 DOMAIN,svscomics.com
 DOMAIN,swag.live
 DOMAIN,swag.pw
@@ -39503,6 +39513,7 @@ DOMAIN,tageschau.de
 DOMAIN,tagesschau.de
 DOMAIN,tagindex.com
 DOMAIN,tagingenieros.com
+DOMAIN,tagomagame.com
 DOMAIN,tags.voachinese.com
 DOMAIN,tagwalk.com
 DOMAIN,tahoe-lafs.org
@@ -40413,7 +40424,6 @@ DOMAIN,theweek.co.uk
 DOMAIN,theweek.com
 DOMAIN,theweek.in
 DOMAIN,thewhiteboxxx.com
-DOMAIN,thewhizmarketing.com
 DOMAIN,thewikihow.com
 DOMAIN,thewindissparkling.tumblr.com
 DOMAIN,thewindrisesmovie.tumblr.com
@@ -41397,7 +41407,6 @@ DOMAIN,trendtwitter.com
 DOMAIN,treo.substack.com
 DOMAIN,trew780918.pixnet.net
 DOMAIN,trex1766.wixsite.com
-DOMAIN,treyyang.com
 DOMAIN,trezor.io
 DOMAIN,triagrama.cl
 DOMAIN,triard.tech
@@ -41565,7 +41574,6 @@ DOMAIN,ttsreader.appspot.com
 DOMAIN,ttsreader.firebaseio.com
 DOMAIN,ttt36.net
 DOMAIN,tttan.com
-DOMAIN,tttea012.wordpress.com
 DOMAIN,tttttt.me
 DOMAIN,ttu-cssnt.blogspot.tw
 DOMAIN,ttv.com.tw
@@ -42743,7 +42751,6 @@ DOMAIN,uu.com
 DOMAIN,uu.zzux.com
 DOMAIN,uu316.net
 DOMAIN,uu8.kozow.com
-DOMAIN,uubqp.com
 DOMAIN,uuc.slyip.com
 DOMAIN,uugqk.j5.biz.tm
 DOMAIN,uukt.idv.tw
@@ -43838,6 +43845,7 @@ DOMAIN,w4600.com
 DOMAIN,w478.com
 DOMAIN,w4event.at
 DOMAIN,w63hp.j5.biz.tm
+DOMAIN,w66.com
 DOMAIN,w6688.com
 DOMAIN,w6i5.4.shop.tm
 DOMAIN,w7.awings.info
@@ -44651,7 +44659,6 @@ DOMAIN,williamhill.com
 DOMAIN,williamlong.com
 DOMAIN,williammallory.com
 DOMAIN,williamsrecord.com
-DOMAIN,willie.idv.tw
 DOMAIN,willow200man.livejournal.com
 DOMAIN,willy84567.pixnet.net
 DOMAIN,wilsoncenter.org
@@ -44669,6 +44676,7 @@ DOMAIN,wincentro.pt
 DOMAIN,winchiefpotatoarms.tumblr.com
 DOMAIN,wincountry.com
 DOMAIN,windermeresun.com
+DOMAIN,window-swap.com
 DOMAIN,windowbroughtcarry.com
 DOMAIN,windows.dns.nextdns.io
 DOMAIN,windows.fandom.com
@@ -44892,6 +44900,7 @@ DOMAIN,world-rights.org
 DOMAIN,world-today-news.com
 DOMAIN,world.einnews.com
 DOMAIN,world.kbs.co.kr
+DOMAIN,world.laotie.xyz
 DOMAIN,world.smallv.wang
 DOMAIN,world.thaipbs.or.th
 DOMAIN,world.time.com
@@ -45407,7 +45416,6 @@ DOMAIN,www.39173366.com
 DOMAIN,www.39173399.com
 DOMAIN,www.3917800.com
 DOMAIN,www.39879.com
-DOMAIN,www.39898.com
 DOMAIN,www.3am.com
 DOMAIN,www.3cblog.idv.tw
 DOMAIN,www.3d-vision.it
@@ -45514,7 +45522,6 @@ DOMAIN,www.5dias.com
 DOMAIN,www.5dm.app
 DOMAIN,www.5high.net
 DOMAIN,www.5ik.cc
-DOMAIN,www.5isotoi5.org
 DOMAIN,www.5lxtv.com
 DOMAIN,www.5percent-design-action.com
 DOMAIN,www.5pool.com
@@ -45602,6 +45609,7 @@ DOMAIN,www.808pb.com
 DOMAIN,www.80sf.com
 DOMAIN,www.818pb.com
 DOMAIN,www.822522.com
+DOMAIN,www.825393.com
 DOMAIN,www.837112.com
 DOMAIN,www.837889.com
 DOMAIN,www.8535.org
@@ -45692,7 +45700,6 @@ DOMAIN,www.9999cn.com
 DOMAIN,www.99asmr.com
 DOMAIN,www.99bbs.com
 DOMAIN,www.99cscs.com
-DOMAIN,www.99ranch.com
 DOMAIN,www.99ranchmarket.com
 DOMAIN,www.99re.com
 DOMAIN,www.99xx.com
@@ -45864,8 +45871,8 @@ DOMAIN,www.aichatting.net
 DOMAIN,www.aicu.cc
 DOMAIN,www.aidc.com.tw
 DOMAIN,www.aiddata.org
-DOMAIN,www.aidungeon.com
 DOMAIN,www.aigcbest.top
+DOMAIN,www.aigirlfriendnetwork.com
 DOMAIN,www.aihubmix.com
 DOMAIN,www.ailabtools.com
 DOMAIN,www.aimp.ru
@@ -47067,6 +47074,7 @@ DOMAIN,www.cannon.com
 DOMAIN,www.canowindranews.com.au
 DOMAIN,www.canstar.cn
 DOMAIN,www.cantonese.asia
+DOMAIN,www.canyon-semi.com.tw
 DOMAIN,www.canyu.org
 DOMAIN,www.caobian.info
 DOMAIN,www.caoporn.com
@@ -47902,9 +47910,11 @@ DOMAIN,www.deathpenatlyinfo.org
 DOMAIN,www.debatepolitics.com
 DOMAIN,www.debc.or.kr
 DOMAIN,www.dec12.com
+DOMAIN,www.dec13.com
 DOMAIN,www.decart.ai
 DOMAIN,www.deccanchronicle.com
 DOMAIN,www.december12.com
+DOMAIN,www.december13.com
 DOMAIN,www.dedelu.com
 DOMAIN,www.deepcoin.com
 DOMAIN,www.deepmind.google
@@ -48034,6 +48044,7 @@ DOMAIN,www.dmmbus.cam
 DOMAIN,www.dmmbus.lol
 DOMAIN,www.dmmsee.bond
 DOMAIN,www.dmmsee.cfd
+DOMAIN,www.dmn12.vip
 DOMAIN,www.dnaav.com
 DOMAIN,www.dncc.gov.bd
 DOMAIN,www.dni.gov
@@ -48614,7 +48625,6 @@ DOMAIN,www.factwire.org
 DOMAIN,www.fademi.blogspot.com
 DOMAIN,www.fafa19.com
 DOMAIN,www.fafa68.com
-DOMAIN,www.fafa88.com
 DOMAIN,www.fahdal.com.tw
 DOMAIN,www.fairchildtv.com
 DOMAIN,www.fairfieldchampion.com.au
@@ -49636,6 +49646,7 @@ DOMAIN,www.google.no
 DOMAIN,www.google.nu
 DOMAIN,www.google.org
 DOMAIN,www.google.pl
+DOMAIN,www.google.play
 DOMAIN,www.google.ps
 DOMAIN,www.google.pt
 DOMAIN,www.google.ro
@@ -49657,6 +49668,7 @@ DOMAIN,www.googlebook.com
 DOMAIN,www.googlebooks.com
 DOMAIN,www.googlecommerce.com
 DOMAIN,www.googlegroups.com
+DOMAIN,www.googlehosted.com
 DOMAIN,www.googlemail.com
 DOMAIN,www.googlemaps.com
 DOMAIN,www.googlesciencefair.com
@@ -50162,6 +50174,7 @@ DOMAIN,www.hoverair.com
 DOMAIN,www.hoverair.hk
 DOMAIN,www.hovione.com
 DOMAIN,www.how.com.vn
+DOMAIN,www.howareyou.work
 DOMAIN,www.howbbs.com
 DOMAIN,www.hoxx.com
 DOMAIN,www.hpc.mil
@@ -50281,6 +50294,7 @@ DOMAIN,www.ibb.gov
 DOMAIN,www.ibet365.com
 DOMAIN,www.ibhk.net
 DOMAIN,www.ibizababes.com
+DOMAIN,www.ibkr.com
 DOMAIN,www.ibm.com
 DOMAIN,www.ibsahq.org
 DOMAIN,www.ibsnsw.org.au
@@ -50504,6 +50518,7 @@ DOMAIN,www.iot.gov.tw
 DOMAIN,www.ipadporn.com
 DOMAIN,www.ipfire.org
 DOMAIN,www.ipfs.io
+DOMAIN,www.iphonese.com
 DOMAIN,www.ipinator.com
 DOMAIN,www.ipkmedia.com
 DOMAIN,www.ipko.pl
@@ -50929,7 +50944,6 @@ DOMAIN,www.keepanonymous.com
 DOMAIN,www.keepsolid.com
 DOMAIN,www.keezmovies.com
 DOMAIN,www.keithmoyer.com
-DOMAIN,www.kel.jp
 DOMAIN,www.kendatire.com
 DOMAIN,www.kenengba.com
 DOMAIN,www.kenhk.org
@@ -50956,6 +50970,7 @@ DOMAIN,www.khmer.rfi.fr
 DOMAIN,www.khmertimeskh.com
 DOMAIN,www.khmusic.tw
 DOMAIN,www.khyentsefoundation.org
+DOMAIN,www.kia.com
 DOMAIN,www.kiamaindependent.com.au
 DOMAIN,www.kibase.com
 DOMAIN,www.kidrex.org
@@ -51196,6 +51211,7 @@ DOMAIN,www.le19.net
 DOMAIN,www.le191.com
 DOMAIN,www.le2222.com
 DOMAIN,www.league-funny.com
+DOMAIN,www.leakgallery.com
 DOMAIN,www.learnfalungong.com
 DOMAIN,www.learnfalungong.org.au
 DOMAIN,www.learningapps.co.uk
@@ -52089,7 +52105,6 @@ DOMAIN,www.my-formosa.com.tw
 DOMAIN,www.my-private-network.co.uk
 DOMAIN,www.my.clevelandclinc.org
 DOMAIN,www.my.gov.uz
-DOMAIN,www.my188home.com
 DOMAIN,www.my285.com
 DOMAIN,www.myactimes.com
 DOMAIN,www.myanonamouse.net
@@ -52274,7 +52289,6 @@ DOMAIN,www.netbirds.com
 DOMAIN,www.netevader.com
 DOMAIN,www.netflav.com
 DOMAIN,www.netflav1.com
-DOMAIN,www.netflix.com
 DOMAIN,www.netflix.dk
 DOMAIN,www.netflix.net
 DOMAIN,www.netignition.com
@@ -52457,6 +52471,7 @@ DOMAIN,www.northvalelink.com
 DOMAIN,www.northweststar.com.au
 DOMAIN,www.nortrom.com
 DOMAIN,www.nos.nl
+DOMAIN,www.noselfsociety.org
 DOMAIN,www.notary.net
 DOMAIN,www.notarypublic.idv.tw
 DOMAIN,www.notebookcheck-cn.com
@@ -53207,6 +53222,7 @@ DOMAIN,www.progressive.org
 DOMAIN,www.project-syndicate.org
 DOMAIN,www.project2049.net
 DOMAIN,www.projectpokemon.org
+DOMAIN,www.projectvoyeur.com
 DOMAIN,www.proletarian.me
 DOMAIN,www.prometheanworld.com
 DOMAIN,www.pronode.net
@@ -54957,7 +54973,6 @@ DOMAIN,www.tibettimes.net
 DOMAIN,www.tibetwatch.org
 DOMAIN,www.ticalun.net
 DOMAIN,www.ticket.com.tw
-DOMAIN,www.tictour.com
 DOMAIN,www.tienphong.vn
 DOMAIN,www.tigerbalm.com
 DOMAIN,www.tigerdirect.com
@@ -55225,6 +55240,7 @@ DOMAIN,www.tuaura.com
 DOMAIN,www.tube4u.com
 DOMAIN,www.tube8.com
 DOMAIN,www.tube8.fr
+DOMAIN,www.tubebdsm.com
 DOMAIN,www.tubecup.com
 DOMAIN,www.tubegalore.com
 DOMAIN,www.tubegals.com
@@ -55400,6 +55416,7 @@ DOMAIN,www.ufunr.net
 DOMAIN,www.ugcloud.ca
 DOMAIN,www.ugo.com
 DOMAIN,www.uh.edu
+DOMAIN,www.uhaul.com
 DOMAIN,www.uhcmedicareplan.com
 DOMAIN,www.uholiday.com.tw
 DOMAIN,www.uhrp.org
@@ -55860,6 +55877,7 @@ DOMAIN,www.w3373.com
 DOMAIN,www.w3school.com
 DOMAIN,www.w3schools.com
 DOMAIN,www.w4uvh.net
+DOMAIN,www.w66.com
 DOMAIN,www.w88.com
 DOMAIN,www.w88ap.com
 DOMAIN,www.w88asia.com
@@ -56464,7 +56482,6 @@ DOMAIN,www.yesjav.com
 DOMAIN,www.yesu.org
 DOMAIN,www.yeswegays.com
 DOMAIN,www.yewtu.be
-DOMAIN,www.yeyang7188.wix.com
 DOMAIN,www.yeyeclub.com
 DOMAIN,www.yg5555.com
 DOMAIN,www.ygdy8.net
@@ -56861,6 +56878,7 @@ DOMAIN,www6.eyny.com
 DOMAIN,www60246242.eyny.com
 DOMAIN,www75.zippyshare.com
 DOMAIN,www7775678.com
+DOMAIN,www84175487.30031818.com
 DOMAIN,www9.pornhd3x.tv
 DOMAIN,www91.eyny.com
 DOMAIN,www95.zippyshare.com
@@ -57680,6 +57698,7 @@ DOMAIN,xxxziz.com
 DOMAIN,xy.opendn.xyz
 DOMAIN,xy4o.iqi.asu.su
 DOMAIN,xyedav.com
+DOMAIN,xyhycdk.vip
 DOMAIN,xys.dxiong.com
 DOMAIN,xys.org
 DOMAIN,xys2.dropin.org
@@ -58055,6 +58074,7 @@ DOMAIN,yota.ru
 DOMAIN,yote.xyz
 DOMAIN,yottube.com
 DOMAIN,yotube.com
+DOMAIN,you-china.com
 DOMAIN,you-get.org
 DOMAIN,you-porn.net
 DOMAIN,you-will-date.com
@@ -58186,7 +58206,6 @@ DOMAIN,youtube.ru
 DOMAIN,youtube.vn
 DOMAIN,youtube.wap.ocry.com
 DOMAIN,youtube4kdownloader.com
-DOMAIN,youtubecutter.com
 DOMAIN,youtubedownloader.com
 DOMAIN,youtubegaming.com
 DOMAIN,youtubei.googleapis.com
@@ -58279,6 +58298,7 @@ DOMAIN,ytscribe.com
 DOMAIN,ytub.com
 DOMAIN,yu.al
 DOMAIN,yu.slyip.net
+DOMAIN,yu3.me
 DOMAIN,yuan.idv.tw
 DOMAIN,yuandun.com
 DOMAIN,yuanluofangss501.blogspot.tw
@@ -58550,7 +58570,6 @@ DOMAIN,zenmarket.jp
 DOMAIN,zenmate.com
 DOMAIN,zenmux.ai
 DOMAIN,zeno.fm
-DOMAIN,zenodo.org
 DOMAIN,zenof2.blogspot.tw
 DOMAIN,zenpeacemakers.org
 DOMAIN,zenra.net
@@ -58678,9 +58697,9 @@ DOMAIN,zh.m.wiktionary.org
 DOMAIN,zh.mexgroup.com
 DOMAIN,zh.mlp.wikia.com
 DOMAIN,zh.moegirl.org
+DOMAIN,zh.myasian.live
 DOMAIN,zh.myavlive.com
 DOMAIN,zh.nyahentai.com
-DOMAIN,zh.oceanmerfolks.com
 DOMAIN,zh.pad.wikia.com
 DOMAIN,zh.planet.wikimedia.org
 DOMAIN,zh.pokerstrategy.com
