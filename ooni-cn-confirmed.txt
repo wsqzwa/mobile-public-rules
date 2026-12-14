@@ -46,7 +46,6 @@ api.bounceme.netoppofentrydddddddddd.netoppofcassandraddd-gateway.machine.netopp
 api.dating.viber.com
 api.viber.com
 api2.sr.roku.com
-app.element.io
 app.wire.com
 arabicdawateislami.net
 archive.is
@@ -63,6 +62,7 @@ az.app.box.com
 azbyka.ru
 b6b.ir
 backchina.com
+backstage-api.com
 ballstate.app.box.com
 bannedbook.org
 baosumuju.com
@@ -94,6 +94,7 @@ cdn-client.medium.com
 cdn.hinet.net
 cdns.grindr.com
 cdporg.blogspot.com
+cgdj4.com
 cgxdave.coindcx.com
 chatgpt.com
 chats.viber.com
@@ -109,7 +110,6 @@ chrlawyers.hk
 citizenlab.ca
 cliti.com
 cloud.app.box.com
-cn.reuters.com
 cn.shafaqna.com
 colegialasreales.com
 commerce.paltalk.com
@@ -150,7 +150,6 @@ elephanttube.com
 ellucian.app.box.com
 email.gate.analytics.webproxy.idc.chinamobile.com
 email.roku.com
-en.minghui.org
 eu20.proxysite.com
 eu3.proxysite.com
 eu9.proxysite.com
@@ -253,6 +252,7 @@ kele43.xyz
 kele45.xyz
 kele47.xyz
 kele51.xyz
+kele55.xyz
 khilafah.net
 krddddddddddata9grafana.bounceme.netoppofcassandraddd-gateway.netoppofentrydddddddddd-krdddddddddcorporation.administratornetoppofentryddddddddddadminsradiodevradioregion.triplinkintl.com
 laborrights.org
@@ -268,8 +268,6 @@ legy-jp.line-apps.com
 legy-sg-addr.line-apps.com
 lesbianpornvideos.com
 lexpress.fr
-liberties.aljazeera.com
-libertyshield.com
 libgen.fun
 libgen.lc
 libgen.li
@@ -350,6 +348,7 @@ obs-jp2-addr-ds.line-apps.com
 obs-sg-addr.line-apps.com
 obs-th.line-apps.com
 obs-vn.line-apps.com
+ofsdevenezuela.blogspot.com
 okwenda.com
 old-roblox-revivals.fandom.com
 oldertube.com
@@ -590,6 +589,7 @@ www.apetube.com
 www.article19.org
 www.assoass.com
 www.awebproxy.com
+www.azirevpn.com
 www.bahai.org
 www.bannedbook.org
 www.bbc.co.uk
@@ -645,6 +645,7 @@ www.hguaw.com
 www.hidemebro.com
 www.hidemyass.com
 www.hizb-ut-tahrir.org
+www.hk01.com
 www.hkbookcity.com
 www.hola.org
 www.homeproxy.com
@@ -684,7 +685,9 @@ www.mmzx4.com
 www.mmzx6.com
 www.mvll2.com
 www.nbcnews.com
+www.nchrd.org
 www.newipnow.com
+www.newpowerparty.tw
 www.occrp.org
 www.oldertube.com
 www.omct.org
