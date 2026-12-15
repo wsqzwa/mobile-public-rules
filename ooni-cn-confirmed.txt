@@ -25,7 +25,6 @@
 9gag.com
 abs.twimg.com
 account.proton.me
-acg18.net
 ads-d.viber.com
 ads.cdn.viber.com
 agent.bounceme.netoppofcassandraddd-gateway.netoppofentrydddddddddd-krdddddddddcorporation.acc-netoppofentryddddddddddadminsradiodevradioregion.triplinkintl.com
@@ -225,7 +224,6 @@ idemocracy.asia
 igp-ig-release-frontend-jp-cv.line-apps.com
 ijmldctj.cc
 imgur.com
-imo.im
 incloak.com
 instagram.uptodown.com
 internal.webproxy.idc-lorien3.azuredevs-65tpp8l-bh-secure-cse-video-private-a-dnssubsets.comssets03.glategoryfronicsadnswildcardproducts.03vpncloud-gitwiresandbox.2.canva-apps.cn
@@ -422,6 +420,7 @@ search.brave.com
 seav999.cc
 seav999.vip
 securevpn.com
+send.firefox.com
 sexalarab.com
 sexjk.com
 shadowsocks.org
@@ -473,13 +472,11 @@ theinitium.com
 theintercept.com
 thepiratebay.org
 thespiritoftengri.com
-thewire.in
 theworld.org
 thunder.free-signal.com
 tiava.com
 tibet.net
 tibetaction.net
-tibetnetwork.org
 timesofindia.indiatimes.com
 tjournal.ru
 today-obs-line-scdn-net.vcdn.line-apps.com
@@ -612,6 +609,7 @@ www.covid19classaction.it
 www.cpj.org
 www.csis.org
 www.dalailamaworld.com
+www.democracynow.org
 www.dinotube.com
 www.dw.com
 www.dwnews.com
@@ -660,11 +658,9 @@ www.hurriyetdailynews.com
 www.ifex.org
 www.ifj.org
 www.ikhwanwiki.com
-www.ilga-europe.org
 www.indiatimes.com
 www.instagram.com
 www.ishr.ch
-www.iuhrdf.org
 www.ivpn.net
 www.ixxx.com
 www.jihadwatch.org
