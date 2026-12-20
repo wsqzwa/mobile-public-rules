@@ -155,6 +155,7 @@ exchangeaccounting20b.webproxy.idc-lorien21swww.bltheluxurystorontor.mgmt.toront
 exhentai.org
 explorer.ooni.org
 f-droid.org
+farsi.euronews.com
 ffqla.net
 findtubes.com
 firewall-wp.bounceme.netoppofcassandraddd-k8s-prd.netoppofentrydddddddddd-krdddddddddcorporation.boards.devradionetoppofcassandraddd-k8s-prd.triplinkintl.com
@@ -377,7 +378,6 @@ pornmd.com
 pornoadler.com
 porntv.com
 porzo.com
-prism-break.org
 private.bounceme.netoppthcassandraddd.netoppofentrydddddddddd-krdddddddddcorporation.dmz.netoppofentrydddddddddddevradioregiontrk.triplinkintl.com
 private.deploy.bounceme.netoppofcassandraddd-netoppofcassandraddd-gateway.netoppofentrydddddddddd-krdddddddddcorporation.version2demo3netoppofentrydddddddddd-krddddddddd-sgp.triplinkintl.com
 production.coingecko.com
@@ -449,7 +449,6 @@ sslproxy.gatewayvvlillylillylilly-test-cslillylillylilly-upld-stg.controller-mya
 sslproxy.gatewayvvlillylillylilly-test-cslillylillylilly-upld-stg.s4-smc-api-cdn.ecom-stgcontrollervod-qa.fw1.hicloudcam.com
 sslproxy.gatewayvvlillylillylillylilly-manage.azure.33333.hicloudcam.com
 sslproxy.gatewayvvlillylillylillylillylilly3lilly.33333.hicloudcam.com
-ssr.tools
 sstm.moe
 startpage.com
 static.cdninstagram.com
@@ -602,10 +601,10 @@ www.business-humanrights.org
 www.businessinsider.com
 www.cartoonpornvideos.com
 www.chinalgbt.org
-www.chinesepen.org
 www.clipconverter.cc
 www.cllzx1.com
 www.clubhouse.com
+www.clubhouseapi.com
 www.coqnu.com
 www.covid19classaction.it
 www.cpj.org
@@ -751,6 +750,7 @@ www.ttdm8.me
 www.tubegalore.com
 www.tubeporn.com
 www.tubepornstars.com
+www.twitch.tv
 www.undofilters.com
 www.us-proxy.org
 www.ushahidi.com
