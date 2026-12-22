@@ -92,6 +92,7 @@ cctv.sslproxy.gatewayh4v-gatewaysit-vipevents.gatewayh.hicloudcam.com
 cdn-client.medium.com
 cdn.hinet.net
 cdporg.blogspot.com
+cfreeporn.com
 cgdj4.com
 cgxdave.coindcx.com
 chatgpt.com
@@ -104,7 +105,6 @@ chinaexaminer.bayvoice.net
 chinalawandpolicy.com
 chinamediaproject.org
 chinaworker.info
-chrlawyers.hk
 citizenlab.ca
 cliti.com
 cloud.app.box.com
@@ -270,6 +270,7 @@ libgen.fun
 libgen.lc
 libgen.li
 libgen.me
+libgen.st
 liffsdk-line-scdn-net.vcdn.line-apps.com
 line.me
 linktr.ee
@@ -293,7 +294,6 @@ mads.dailymail.co.uk
 maikele.cc
 mail.proton.me
 manager-line-scdn-net.vcdn.line-apps.com
-mangmang.run
 maps.google.gm
 mastodon.cloud
 mastodon.sdf.org
@@ -316,6 +316,7 @@ minzhuzhongguo.org
 mixpanel.cdn.viber.com
 mogusp.tv
 movements.org
+moviegalore.com
 mrmen.fandom.com
 msguancha.com
 mstdn.io
@@ -359,8 +360,8 @@ orichi247.workers.dev
 orientaldaily.on.cc
 origin.bounceme.netoppofcassandraddd-k8s-prd.netoppofentrydddddddddd-krdddddddddcorporation.devradionetoppofcassandraddd-k8s-prddevenv2.triplinkintl.com
 ovojav.cc
-ovojav.org
 ovojav21.cc
+ovojav41.cc
 ovojav8.cc
 owedjiw.cn
 pagepoker-line-scdn-net.vcdn.line-apps.com
@@ -404,8 +405,8 @@ rmtt.xyz
 rmtt5.com
 rogerebert.disqus.com
 ru.yahoo.com
-rumble.com
 rutracker.org
+s.pinimg.com
 s3.hw.bounceme.netoppofcassandraddd-k8s-prd-region.netoppofentrydddddddddd-krdddddddddcorporation.devradionetoppofcassandraddd-k8s-prd.triplinkintl.com
 safeguarddefenders.com
 safelove.ir
@@ -572,7 +573,6 @@ wtktneny.cc
 wwmpgwtv.cc
 www.128av.app
 www.4everproxy.com
-www.64memo.com
 www.881903.com
 www.9sesp1.com
 www.adultpfree.com
@@ -582,6 +582,7 @@ www.aljazeera.com
 www.aljazeera.net
 www.alukah.net
 www.americannaziparty.com
+www.amnesty.org
 www.amnestyusa.org
 www.apetube.com
 www.article19.org
@@ -624,7 +625,6 @@ www.ekhokavkaza.com
 www.el-ladies.com
 www.elephanttube.com
 www.englandproxy.co.uk
-www.etaa.org.au
 www.etp168.com
 www.falundafa.org
 www.fcchk.org
@@ -655,7 +655,6 @@ www.homeproxy.com
 www.hootsuite.com
 www.hotspotshield.com
 www.hrc.org
-www.hrichina.org
 www.hrw.org
 www.huaxiabao.org
 www.huffpost.com
@@ -731,7 +730,6 @@ www.sbc.net
 www.scribd.com
 www.search.com
 www.sendspace.com
-www.smhric.org
 www.snapchat.com
 www.socks-proxy.net
 www.spiegel.de
@@ -751,6 +749,7 @@ www.tubegalore.com
 www.tubeporn.com
 www.tubepornstars.com
 www.twitch.tv
+www.ultimate-anonymity.com
 www.undofilters.com
 www.us-proxy.org
 www.ushahidi.com
@@ -840,3 +839,4 @@ zendproxy.com
 zfp165.buzz
 zfp173.buzz
 zhs.globalvoices.org
+zibanawak.blogspot.com
