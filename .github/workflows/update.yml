@@ -19,7 +19,19 @@ jobs:
         run: |
           failed=0
           for source in ooni greatfire; do
-            python3 update.py "$source" || failed=1
+            succeeded=0
+            for attempt in 1 2 3; do
+              if python3 update.py "$source"; then
+                succeeded=1
+                break
+              fi
+              if test "$attempt" -lt 3; then
+                sleep $((attempt * 10))
+              fi
+            done
+            if test "$succeeded" -ne 1; then
+              failed=1
+            fi
           done
           for file in ooni-cn-confirmed.txt greatfire-blocked-web.txt; do
             if test -s "$file"; then git add -- "$file"; fi
