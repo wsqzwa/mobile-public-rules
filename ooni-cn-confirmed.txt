@@ -38,7 +38,6 @@ aloha.viber.com
 am-gdpr.appspot.com
 angelgals.com
 annas-archive.org
-aphrsw.com
 api.3vxy9oly2cjgocuwwtatktolo4ifhs3k.sslproxy.gatewayelasticbeanstalk.productions-cvs-v.hikops.com
 api.appapi.webproxy.idsru-hd.0-idsru-0-splunk-miservicemanagerorwarder-cnbj6semeas.ezviz7.com
 api.bounceme.netoppofentrydddddddddd.netoppofcassandraddd-gateway.machine.netoppofentrydddddddddd-krdddddddddcorporation.netoppofentryddddddddddadminsradiodevradioregion.triplinkintl.com
@@ -164,7 +163,6 @@ foximx.com
 freedomhouse.org
 freesafeip.com
 freespeechdebate.com
-freetibet.org
 fri-gate.org
 fridaysforfuture.org
 fupload-usw1.app.box.com
@@ -186,7 +184,6 @@ git.wondershare.cn
 globalbpa.net
 globalvoices.org
 glswww.cn
-goallway.com
 gombadi.com
 gonzoxxxmovies.com
 google.jo
@@ -267,6 +264,7 @@ legy-sg-addr.line-apps.com
 lesbianpornvideos.com
 lexpress.fr
 libgen.fun
+libgen.is
 libgen.lc
 libgen.li
 libgen.me
@@ -300,6 +298,7 @@ mastodon.sdf.org
 mastodon.social
 mastodon.xyz
 matcha.xyz
+matrix.org
 maturetube.com
 mcdonalds.fandom.com
 media.api.aws.viber.com
@@ -584,7 +583,6 @@ www.9sesp1.com
 www.abc.net.au
 www.adultpfree.com
 www.adventist.org
-www.advocate.com
 www.aljazeera.com
 www.aljazeera.net
 www.alukah.net
@@ -750,7 +748,6 @@ www.theguardian.com
 www.thestandard.com.hk
 www.tiava.com
 www.toroporno.com
-www.trust.zone
 www.ttdm7.me
 www.ttdm8.me
 www.tubegalore.com
@@ -846,7 +843,6 @@ zbggbktlr.cc
 zello.com
 zend2.com
 zendproxy.com
-zfp165.buzz
 zfp173.buzz
 zhs.globalvoices.org
 zibanawak.blogspot.com
