@@ -24,7 +24,6 @@
 91porna61.com
 91porna64.com
 9gag.com
-abs.twimg.com
 ads-d.viber.com
 ads.cdn.viber.com
 agent.bounceme.netoppofcassandraddd-gateway.netoppofentrydddddddddd-krdddddddddcorporation.acc-netoppofentryddddddddddadminsradiodevradioregion.triplinkintl.com
@@ -348,7 +347,6 @@ obs-sg-addr.line-apps.com
 obs-th.line-apps.com
 obs-vn.line-apps.com
 ofsdevenezuela.blogspot.com
-okwenda.com
 old-roblox-revivals.fandom.com
 oldertube.com
 olovetime.com
@@ -407,7 +405,6 @@ riseup.net
 rmtt.xyz
 rmtt5.com
 rogerebert.disqus.com
-ru.yahoo.com
 rutracker.org
 s.pinimg.com
 s3.hw.bounceme.netoppofcassandraddd-k8s-prd-region.netoppofentrydddddddddd-krdddddddddcorporation.devradionetoppofcassandraddd-k8s-prd.triplinkintl.com
@@ -454,7 +451,6 @@ sslproxy.gatewayvvlillylillylilly-test-cslillylillylilly-upld-stg.controller-mya
 sslproxy.gatewayvvlillylillylilly-test-cslillylillylilly-upld-stg.s4-smc-api-cdn.ecom-stgcontrollervod-qa.fw1.hicloudcam.com
 sslproxy.gatewayvvlillylillylillylilly-manage.azure.33333.hicloudcam.com
 sslproxy.gatewayvvlillylillylillylillylilly3lilly.33333.hicloudcam.com
-sstm.moe
 startpage.com
 static.cdninstagram.com
 staticxx.facebook.com
@@ -591,6 +587,7 @@ www.amnesty.org
 www.amnestyusa.org
 www.apetube.com
 www.article19.org
+www.ask.com
 www.assoass.com
 www.awebproxy.com
 www.azirevpn.com
@@ -612,6 +609,7 @@ www.clipconverter.cc
 www.cllzx1.com
 www.clubhouse.com
 www.clubhouseapi.com
+www.coinbase.com
 www.coqnu.com
 www.covid19classaction.it
 www.cpj.org
@@ -730,6 +728,7 @@ www.ptt.cc
 www.renyurenquan.org
 www.rfa.org
 www.rferl.org
+www.rfi.fr
 www.rthk.hk
 www.saaid.net
 www.sbc.net
